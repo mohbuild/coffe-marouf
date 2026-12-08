@@ -1,0 +1,6 @@
+{
+  "name": "بن معروف — قهوة عربية ومختصة محمصة طازجة",
+  "description": "خمس نكهات أصيلة من بن معروف. محمصة ببطء ومغلفة طازجة كل يوم.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
